@@ -15,3 +15,9 @@ Public Privacy Policy and Support pages for Tila (疊韻), an iPhone puzzle game
 - 支援: https://penjapenja.github.io/tila/zh-Hant/support.html
 - 服務條款: https://penjapenja.github.io/tila/zh-Hant/terms.html
 
+## Simplified Chinese
+
+- 首页: https://penjapenja.github.io/tila/zh-Hans/
+- 隐私政策: https://penjapenja.github.io/tila/zh-Hans/privacy.html
+- 支持: https://penjapenja.github.io/tila/zh-Hans/support.html
+- 服务条款: https://penjapenja.github.io/tila/zh-Hans/terms.html
