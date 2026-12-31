@@ -1,6 +1,6 @@
-# Tila — Privacy Policy, Support and Terms of Service
+# Times Two — Privacy Policy, Support and Terms of Service
 
-Public Privacy Policy and Support pages for Tila (疊韻), an iPhone puzzle game by Penja Penja LLC.
+Public Privacy Policy and Support pages for Times Two (疊疊), an iPhone puzzle game by Penja Penja LLC.
 
 - Home: https://penjapenja.github.io/tila/
 - Privacy Policy: https://penjapenja.github.io/tila/privacy.html
